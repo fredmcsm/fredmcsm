@@ -10,6 +10,7 @@
 
 <p align="center"><img width="600" src="https://github.com/user-attachments/assets/8d4b70d3-ad16-413d-9342-95a14b3ca87e"/>
 <img width="1000"
+
   
 
   [ata](https://generalgrievous.atabook.org)   ㅤ,  ㅤ[strawpage](https://jedihunter.straw.page)  ㅤ,  ㅤ[prns](https://pronouns.cc/@aspenmoorsm) 
