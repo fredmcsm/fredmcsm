@@ -12,5 +12,5 @@
 
   
 
-  [ata](https://fredmcsm.atabook.org)   ㅤ,  ㅤ[strawpage](https://jedihunter.straw.page)  ㅤ,  ㅤ[prns](https://pronouns.cc/@aspenmoorsm) 
+  [ata](https://fredmcsm.atabook.org)   ㅤ,  ㅤ[strawpage](https://fredmcsm.straw.page/)  ㅤ,  ㅤ[prns](https://pronouns.cc/@aspenmoorsm) 
 <img src="https://github.com/user-attachments/assets/1c4cc69f-85e8-4962-86db-62177b17c75e"/>
